@@ -54,6 +54,21 @@ Google Sans for all editable text, including charts and tables. Check Thai and E
 
 When text does not fit, cut words, enlarge the container or split the slide. Do not shrink below these sizes or rely on auto-fit.
 
+## Spacing and density
+
+| Element | Rule |
+|---|---|
+| Card padding | At least 0.15 in on all four sides. |
+| Gap between cards or panels | 0.20 in, the same horizontally and vertically. |
+| Content start and end | Start at y=1.85 and end by y=4.80, including the last card row and table. |
+| Cards with images | At most 4 per slide: 2 × 2 with the image left and text right, or 3 in one row. |
+| Card images | One box size per slide, with a consistent view and a plain or transparent background. |
+| Tables | One per slide, at most 6 body rows. Keep each cell to one line where possible, never more than two. |
+| Notes beside a diagram | At most 3 short bullets. |
+| Images beside a table | At most one, and only when it explains the table. |
+
+Split the slide when content exceeds a limit. Move supporting detail to speaker notes only when the slide still explains itself.
+
 ## Layout selection
 
 Keep the argument visible: the evidence, what it means for the customer, and the TPS response.
@@ -99,5 +114,5 @@ Speaker notes hold sources, full context and qualifications, but never the only 
 
 1. Save as a new revision and keep the user-edited source.
 2. Confirm slide count, canvas, chart count, chart values and categories.
-3. Open in PowerPoint without a repair prompt and inspect every slide for clipping, overlap, wrapping, chart-label collisions, image distortion, footer conflicts and fallback fonts.
+3. Open in PowerPoint without a repair prompt and inspect every slide for clipping, overlap, wrapping, chart-label collisions, image distortion, footer conflicts, fallback fonts and the spacing and density limits.
 4. Compare titles, colors and chart labels across slides of the same type.
