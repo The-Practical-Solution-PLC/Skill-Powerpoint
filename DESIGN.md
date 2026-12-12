@@ -52,6 +52,8 @@ Google Sans for all editable text, including charts and tables. Check Thai and E
 | Table cells | 12 pt |
 | Caption, chart labels, legend | 10.5 pt; never below 10 pt |
 
+Write titles as one plain phrase. Do not use ":" to split a title into topic and subtopic.
+
 When text does not fit, cut words, enlarge the container or split the slide. Do not shrink below these sizes or rely on auto-fit.
 
 ## Spacing and density
@@ -63,7 +65,7 @@ When text does not fit, cut words, enlarge the container or split the slide. Do 
 | Content start and end | Start at y=1.85 and end by y=4.80, including the last card row and table. |
 | Cards with images | At most 4 per slide: 2 × 2 with the image left and text right, or 3 in one row. |
 | Card images | One box size per slide, with a consistent view and a plain or transparent background. |
-| Tables | One per slide, at most 6 body rows. Keep each cell to one line where possible, never more than two. |
+| Tables | One per slide, at most 6 body rows. One line per table cell. Keep a short reason or context that helps the presenter tell the story; move longer detail to speaker notes. |
 | Notes beside a diagram | At most 3 short bullets. |
 | Images beside a table | At most one, and only when it explains the table. |
 
